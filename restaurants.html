@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurants | FreshBite</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header class="navbar">
+        <a href="index.html" class="logo">FreshBite</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="restaurants.html" class="active">Restaurants</a>
+            <a href="menu.html">Menu</a>
+            <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main style="padding-top: 3rem;">
+        <section class="restaurant-section">
+            <h1 class="section-title">All Partner Restaurants</h1>
+            <p style="text-align: center; color: #666; margin-bottom: 3rem;">Choose from our top-rated local favorites and discover your next great meal.</p>
+            
+            <!-- Your main.js file will automatically find this ID and inject the restaurant cards here! -->
+            <div class="grid" id="restaurant-grid"></div>
+        </section>
+    </main>
+
+    <!-- JavaScript Files -->
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

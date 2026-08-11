@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshBite | Online Food Ordering</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header class="navbar">
+        <div class="logo">FreshBite</div>
+        <nav>
+            <a href="index.html" class="active">Home</a>
+            <a href="restaurants.html">Restaurants</a>
+            <a href="menu.html">Menu</a>
+            <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENT -->
+   <main>
+        <!-- 1. Hero Banner Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Craving something delicious?</h1>
+                <p>Get the best food from top restaurants delivered straight to your door.</p>
+                <a href="restaurants.html" class="cta-button">Explore Restaurants</a>
+            </div>
+        </section>
+        
+        <!-- 2. Featured Restaurants Section (Properly outside the hero banner) -->
+        <section class="restaurant-section">
+            <h2 class="section-title">Featured Restaurants</h2>
+            
+            <!-- This empty grid is where our JavaScript will insert the cards -->
+            <div class="grid" id="restaurant-grid"></div>
+        </section>
+    </main>
+
+    <!-- JavaScript Files -->
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

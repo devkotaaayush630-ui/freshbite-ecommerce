@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Account | FreshBite</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">FreshBite</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="restaurants.html">Restaurants</a>
+            <a href="menu.html">Menu</a>
+            <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+        </nav>
+    </header>
+
+    <main style="max-width: 800px; margin: auto; padding-top: 3rem;">
+        
+        <!-- Welcome Section (Injected by JS) -->
+        <div id="account-welcome" style="margin-bottom: 3rem; text-align: center;"></div>
+
+        <!-- Dashboard Layout -->
+        <div class="grid" style="grid-template-columns: 1fr 1fr; gap: 2rem; padding: 0;">
+            
+            <!-- Profile Card -->
+            <div class="card" style="padding: 2rem; text-align: center;">
+                <div style="font-size: 3rem; margin-bottom: 1rem;">👤</div>
+                <h3 style="margin-bottom: 1rem;">Profile Details</h3>
+                <p style="color: #666; margin-bottom: 0.5rem;" id="profile-email"></p>
+                <button onclick="handleLogout()" class="remove-btn" style="margin-top: 1.5rem; width: 100%;">Log Out</button>
+            </div>
+
+            <!-- Mock Order History Card -->
+            <div class="card" style="padding: 2rem;">
+                <h3 style="margin-bottom: 1.5rem;">Recent Orders</h3>
+                <div style="border-bottom: 1px solid #eee; padding-bottom: 1rem; margin-bottom: 1rem;">
+                    <p style="font-weight: bold; color: var(--brand-orange);">Order #FB-8042</p>
+                    <p style="font-size: 0.9rem; color: #666;">Spicy Symphony • $18.49</p>
+                    <p style="font-size: 0.8rem; color: #999;">Delivered on Aug 10, 2026</p>
+                </div>
+                <div>
+                    <p style="font-weight: bold; color: var(--brand-orange);">Order #FB-7719</p>
+                    <p style="font-size: 0.9rem; color: #666;">The Rustic Slice • $25.50</p>
+                    <p style="font-size: 0.8rem; color: #999;">Delivered on Aug 02, 2026</p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

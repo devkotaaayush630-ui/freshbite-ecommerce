@@ -1,0 +1,250 @@
+/* --- DESIGN SYSTEM VARIABLES --- */
+:root {
+    --brand-orange: #FF6B35;
+    --bg-cream: #FFF8F0;
+    --text-brown: #2D1B12;
+    --white: #FFFFFF;
+}
+
+/* --- GLOBAL RESETS --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /* Using a clean, modern sans-serif font */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-cream);
+    color: var(--text-brown);
+    line-height: 1.6;
+}
+
+/* --- NAVIGATION BAR --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--white);
+    padding: 1.2rem 5%;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--brand-orange);
+    text-decoration: none;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text-brown);
+    margin-left: 25px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+nav a:hover, nav a.active {
+    color: var(--brand-orange);
+}
+
+/* --- HERO BANNER --- */
+.hero {
+    background-color: var(--brand-orange);
+    color: var(--white);
+    padding: 5rem 5%;
+    text-align: center;
+    border-radius: 0 0 20px 20px; /* Rounds the bottom corners */
+    margin-bottom: 3rem;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: var(--white);
+    color: var(--brand-orange);
+    padding: 12px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.cta-button:hover {
+    background-color: var(--bg-cream);
+    transform: translateY(-2px); /* Slight lift effect on hover */
+} /* <--- THIS CLOSING BRACKET WAS MISSING! */
+
+
+/* --- TYPOGRAPHY & HEADINGS --- */
+.section-title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: var(--text-brown);
+}
+
+/* --- GRID SYSTEM --- */
+.grid {
+    display: grid;
+    /* This automatically creates responsive columns based on screen size */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    padding: 0 5%;
+    margin-bottom: 3rem;
+}
+
+/* --- CARDS --- */
+.card {
+    background-color: var(--white);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px); /* Makes the card "float" up on hover */
+}
+
+/* Card Image Placeholder */
+.card-img {
+    width: 100%;
+    height: 180px;
+    background-color: #e0d8d0; /* A soft beige placeholder color */
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 1.5rem;
+}
+
+.card-title {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
+
+.card-info {
+    display: flex;
+    justify-content: space-between;
+    color: #666;
+    margin-bottom: 1.5rem;
+    font-size: 0.95rem;
+}
+
+.card-btn {
+    display: block;
+    text-align: center;
+    background-color: var(--brand-orange);
+    color: var(--white);
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.card-btn:hover {
+    background-color: #e55a2b;
+}
+
+/* --- DIETARY TAGS --- */
+.diet-tag {
+    display: inline-block;
+    background-color: #e8ded3;
+    color: var(--text-brown);
+    padding: 4px 10px;
+    border-radius: 15px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    margin-right: 5px;
+    margin-bottom: 15px;
+}/* --- CART STYLES --- */
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--white);
+    padding: 1.5rem;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.cart-item-details h3 {
+    margin-bottom: 0.5rem;
+    color: var(--text-brown);
+}
+
+.cart-item-price {
+    font-weight: bold;
+    color: var(--brand-orange);
+    font-size: 1.2rem;
+}
+
+.remove-btn {
+    background-color: #ff4d4d;
+    color: var(--white);
+    border: none;
+    padding: 5px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 8px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.remove-btn:hover {
+    background-color: #cc0000;
+}/* --- FORMS & CHECKOUT STYLES --- */
+.form-container {
+    background-color: var(--white);
+    padding: 2.5rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    margin-bottom: 4rem;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+    color: var(--text-brown);
+}
+
+.form-group input, 
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit; /* Inherits the font from the body */
+}
+
+.form-group input:focus, 
+.form-group select:focus {
+    outline: none;
+    border-color: var(--brand-orange);
+    box-shadow: 0 0 5px rgba(255, 107, 53, 0.3);
+}

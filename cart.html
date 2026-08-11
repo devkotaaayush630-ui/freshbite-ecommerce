@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart | FreshBite</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header class="navbar">
+        <a href="index.html" class="logo">FreshBite</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="restaurants.html">Restaurants</a>
+            <a href="menu.html">Menu</a>
+            <a href="cart.html" class="active">Cart (<span id="cart-count">0</span>)</a>
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main style="padding-top: 3rem; max-width: 800px; margin: auto;">
+        <h1 class="section-title">Your Shopping Cart</h1>
+        
+        <!-- Cart items will be generated inside this container -->
+        <div id="cart-container"></div>
+
+        <!-- The Order Summary (Total Price & Checkout Button) -->
+        <div id="cart-summary" style="display: none; text-align: right; margin-top: 2rem; padding-top: 2rem; border-top: 2px solid #e8ded3;">
+            <h2 style="margin-bottom: 1rem;">Total: $<span id="cart-total">0.00</span></h2>
+            <a href="checkout.html" class="cta-button">Proceed to Checkout</a>
+        </div>
+    </main>
+
+    <!-- JavaScript Files -->
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

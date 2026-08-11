@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | FreshBite</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header class="navbar">
+        <a href="index.html" class="logo">FreshBite</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="restaurants.html">Restaurants</a>
+            <a href="menu.html">Menu</a>
+            <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main style="max-width: 500px; margin: auto; padding-top: 5rem;">
+        <div class="form-container" style="text-align: center;">
+            <h1 class="section-title" style="margin-bottom: 1rem;">Welcome Back</h1>
+            <p style="color: #666; margin-bottom: 2rem;">Sign in to access your saved addresses and order history.</p>
+            
+            <form id="login-form" onsubmit="handleLogin(event)" style="text-align: left;">
+                <div class="form-group">
+                    <label for="login-name">First Name</label>
+                    <input type="text" id="login-name" required placeholder="e.g. Aayush">
+                </div>
+                
+                <div class="form-group">
+                    <label for="login-email">Email Address</label>
+                    <input type="email" id="login-email" required placeholder="name@example.com">
+                </div>
+
+                <button type="submit" class="cta-button" style="width: 100%; margin-top: 1rem; border: none; cursor: pointer; font-size: 1.1rem;">
+                    Sign In
+                </button>
+            </form>
+        </div>
+    </main>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
